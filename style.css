@@ -1,0 +1,164 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO GERAL */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1f1f1f, #121212);
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+    display: flex;
+    gap: 30px;
+}
+
+/* CALCULADORA */
+.calculadora {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.5);
+    width: 320px;
+}
+
+/* DISPLAY */
+.display-container {
+    margin-bottom: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 70px;
+    font-size: 28px;
+    text-align: right;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    background: #1e1e1e;
+    color: #fff;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* GRID DOS BOTÕES */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* BOTÕES PADRÃO */
+button {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #2a2a2a;
+    color: white;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.4);
+}
+
+/* HOVER */
+button:hover {
+    transform: translateY(-3px);
+    background: #3a3a3a;
+}
+
+/* CLIQUE */
+button:active {
+    transform: scale(0.95);
+}
+
+/* OPERADORES */
+.operador {
+    background: #ff9500;
+    color: white;
+}
+
+.operador:hover {
+    background: #ffad33;
+}
+
+/* BOTÃO IGUAL */
+.igual {
+    background: #00c896;
+    color: white;
+}
+
+.igual:hover {
+    background: #00e0a8;
+}
+
+/* BOTÃO CLEAR */
+.clear {
+    background: #ff3b30;
+}
+
+.clear:hover {
+    background: #ff5c53;
+}
+
+/* BOTÃO ZERO OCUPA 2 COLUNAS */
+.zero {
+    grid-column: span 2;
+}
+
+/* HISTÓRICO */
+#historico {
+    width: 260px;
+    max-height: 450px;
+    overflow-y: auto;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(20px);
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* cada item */
+.item-historico {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: 0.3s;
+}
+
+/* expressão menor */
+.conta {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+}
+
+/* resultado maior e destacado */
+.resultado {
+    font-size: 20px;
+    font-weight: bold;
+    color: #00e0a8;
+}
+
+/* efeito ao passar mouse */
+.item-historico:hover {
+    transform: translateX(5px);
+}
+
+/* scroll mais bonito */
+#historico::-webkit-scrollbar {
+    width: 6px;
+}
+
+#historico::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
